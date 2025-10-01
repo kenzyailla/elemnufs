@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظريات علم النفس في بناء الشخصية القوية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "noto kufi arabic", sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #4facfe 0%, #28282B 100%);
+            border-radius: 15px;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .theory-detail {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            display: none;
+        }
+        
+        .theory-detail.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .theory-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .theory-icon {
+            font-size: 3rem;
+            color: #4facfe;
+        }
+        
+        .theory-title {
+            font-size: 2.2rem;
+            color: #2c3e50;
+        }
+        
+        .psychologist {
+            font-size: 1.3rem;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .theory-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 25px;
+        }
+        
+        .theory-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .key-points {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #4facfe;
+        }
+        
+        .key-points h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .key-points ul {
+            list-style-type: none;
+        }
+        
+        .key-points li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #ddd;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .key-points li:before {
+            content: "•";
+            position: absolute;
+            right: 0;
+            color: #4facfe;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .applications {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .applications h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .theory-nav {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+        
+        .theory-btn {
+            background: white;
+            border: none;
+            padding: 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #4facfe;
+        }
+        
+        .theory-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            background: #f8f9fa;
+        }
+        
+        .theory-btn.active {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+        }
+        
+        .btn-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .btn-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        
+        .comparison-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 40px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .comparison-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 4px solid #667eea;
+        }
+        
+        .comparison-title {
+            font-size: 1.3rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 25px;
+            color: #7f8c8d;
+            font-size: 1rem;
+            border-top: 1px solid #eee;
+        }
+        
+        .back-btn {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+        
+        .back-btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .theory-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .theory-nav {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-brain"></i> نظريات علم النفس في بناء الشخصية القوية</h1>
+            <p class="subtitle">استكشاف متعمق لأهم النظريات النفسية التي تفسر تكوين الشخصية القوية وكيفية تطويرها</p>
+        </header>
+
+        <div class="theory-nav">
+            <button class="theory-btn active" onclick="showTheory('traits')">
+                <i class="btn-icon fas fa-chess-king"></i>
+                <div class="btn-title">نظرية السمات</div>
+            </button>
+            <button class="theory-btn" onclick="showTheory('psychoanalysis')">
+                <i class="btn-icon fas fa-mask"></i>
+                <div class="btn-title">التحليل النفسي</div>
+            </button>
+            <button class="theory-btn" onclick="showTheory('social')">
+                <i class="btn-icon fas fa-chart-line"></i>
+                <div class="btn-title">التعلم الاجتماعي</div>
+            </button>
+            <button class="theory-btn" onclick="showTheory('hardiness')">
+                <i class="btn-icon fas fa-user-shield"></i>
+                <div class="btn-title">الصلابة النفسية</div>
+            </button>
+            <button class="theory-btn" onclick="showTheory('cognitive')">
+                <i class="btn-icon fas fa-cogs"></i>
+                <div class="btn-title">التقييم المعرفي</div>
+            </button>
+            <button class="theory-btn" onclick="showTheory('positive')">
+                <i class="btn-icon fas fa-hands-helping"></i>
+                <div class="btn-title">علم النفس الإيجابي</div>
+            </button>
+        </div>
+
+        <!-- نظرية السمات -->
+        <div id="traits" class="theory-detail active">
+            <div class="theory-header">
+                <i class="theory-icon fas fa-chess-king"></i>
+                <div>
+                    <h2 class="theory-title">نظرية السمات في الشخصية</h2>
+                    <div class="psychologist">جوردون ألبورت - رايموند كاتل - هانز أيزنك</div>
+                </div>
+            </div>
+            
+            <div class="theory-content">
+                <div class="theory-description">
+                    <p>ترى نظرية السمات أن الشخصية تتكون من مجموعة من السمات الثابتة نسبياً التي تحدد سلوك الفرد. هذه السمات تمثل استعدادات مستقرة للاستجابة بطرق معينة في مواقف مختلفة.</p>
+                    
+                    <p><strong>جوردون ألبورت</strong> صنف السمات إلى ثلاثة مستويات:</p>
+                    <ul>
+                        <li><strong>السمات الأساسية:</strong> سمات مهيمنة تتحكم في حياة الشخص</li>
+                        <li><strong>السمات المركزية:</strong> الصفات الأساسية التي تشكل الشخصية</li>
+                        <li><strong>السمات الثانوية:</strong> تظهر فقط في مواقف محددة</li>
+                    </ul>
+                    
+                    <p><strong>رايموند كاتل</strong> طور نموذج السمات الستة عشر، بينما حدد <strong>هانز أيزنك</strong> ثلاثة أبعاد رئيسية: الانبساط-الانطواء، العصابية-الثبات الانفعالي، والذهانية-التحكم في الذات.</p>
+                </div>
+                
+                <div class="key-points">
+                    <h3>السمات الخمس الكبرى (OCEAN)</h3>
+                    <ul>
+                        <li><strong>الانفتاح على التجربة:</strong> الخيال، الفضول، الإبداع</li>
+                        <li><strong>الضمير الحي:</strong> التنظيم، المسؤولية، المثابرة</li>
+                        <li><strong>الانبساط:</strong> الطاقة، الحماس، الاجتماعية</li>
+                        <li><strong>التوافق:</strong> التعاون، اللطف، التعاطف</li>
+                        <li><strong>العصابية:</strong> القلق، المزاجية، الحساسية العاطفية</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="applications">
+                <h3>كيف تبني شخصية قوية بناءً على نظرية السمات؟</h3>
+                <p>• حدد سماتك القوية واعمل على تعزيزها</p>
+                <p>• طور السمات المرتبطة بالضمير الحي والانفتاح</p>
+                <p>• اعمل على تقليل تأثير العصابية من خلال إدارة المشاعر</p>
+                <p>• استخدم معرفتك بسماتك في اختيار البيئات المناسبة</p>
+            </div>
+        </div>
+
+        <!-- التحليل النفسي -->
+        <div id="psychoanalysis" class="theory-detail">
+            <div class="theory-header">
+                <i class="theory-icon fas fa-mask"></i>
+                <div>
+                    <h2 class="theory-title">التحليل النفسي والشخصية</h2>
+                    <div class="psychologist">سيغموند فرويد - كارل يونغ - ألفريد أدلر</div>
+                </div>
+            </div>
+            
+            <div class="theory-content">
+                <div class="theory-description">
+                    <p>يؤكد التحليل النفسي على دور العمليات اللاواعية والصراعات الداخلية في تشكيل الشخصية. وفقاً لفرويد، تتكون الشخصية من ثلاثة مكونات:</p>
+                    
+                    <p><strong>الهو (ID):</strong> الجانب البدائي الذي يسعى للإشباع الفوري</p>
+                    <p><strong>الأنا (EGO):</strong> الجزء الواقعي الذي يوازن بين الهو والأنا الأعلى</p>
+                    <p><strong>الأنا الأعلى (SUPEREGO):</strong> الجانب الأخلاقي والمثالي</p>
+                    
+                    <p><strong>كارل يونغ</strong> أضاف مفهومي الشخصية والظل، بينما ركز <strong>ألفريد أدلر</strong> على الشعور بالنقص والسعي toward التفوق.</p>
+                    
+                    <p>تمر الشخصية بخمس مراحل نفسية-جنسية حسب فرويد: الفموية، الشرجية، القضيبية، الكمون، والتناسلية.</p>
+                </div>
+                
+                <div class="key-points">
+                    <h3>آليات الدفاع النفسي</h3>
+                    <ul>
+                        <li><strong>الكبت:</strong> دفع الأفكار المزعجة إلى اللاوعي</li>
+                        <li><strong>الإسقاط:</strong> نسب المشاعر غير المقبولة للآخرين</li>
+                        <li><strong>التعويض:</strong> التعويض عن الضعف بتطوير نقاط قوة</li>
+                        <li><strong>التسامي:</strong> تحويل الطاقة إلى أنشطة مقبولة اجتماعياً</li>
+                        <li><strong>التبرير:</strong> إعطاء أسباب مقبولة لسلوك غير مقبول</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="applications">
+                <h3>كيف تبني شخصية قوية بناءً على التحليل النفسي؟</h3>
+                <p>• طور الأنا القوية القادرة على الموازنة بين الرغبات والمبادئ</p>
+                <p>• اعترف بصراعاتك الداخلية وعمل على حلها</p>
+                <p>• استخدم آليات الدفاع الناضجة مثل التسامي</p>
+                <p>• اعمل على دمج الشخصية والظل حسب يونغ</p>
+            </div>
+        </div>
+
+        <!-- التعلم الاجتماعي -->
+        <div id="social" class="theory-detail">
+            <div class="theory-header">
+                <i class="theory-icon fas fa-chart-line"></i>
+                <div>
+                    <h2 class="theory-title">نظرية التعلم الاجتماعي</h2>
+                    <div class="psychologist">ألبرت باندورا - جوليان روتر</div>
+                </div>
+            </div>
+            
+            <div class="theory-content">
+                <div class="theory-description">
+                    <p>ترى نظرية التعلم الاجتماعي أن الشخصية تتشكل من خلال التفاعل بين العوامل البيئية والعمليات المعرفية. نحن نتعلم ليس فقط من خلال التجربة المباشرة، ولكن أيضاً من خلال الملاحظة والنمذجة.</p>
+                    
+                    <p><strong>باندورا</strong> قدم مفهوم <strong>الكفاءة الذاتية</strong> الذي يشير إلى اعتقاد الفرد بقدرته على تنفيذ السلوك اللازم لإنتاج النتائج المرجوة. كما أكد على <strong>التعلم بالملاحظة</strong> الذي يحدث من خلال:</p>
+                    <ul>
+                        <li>الانتباه للنموذج</li>
+                        <li>الاحتفاظ بالسلوك في الذاكرة</li>
+                        <li>التكرار الحركي</li>
+                        <li>الدافع للتكرار</li>
+                    </ul>
+                    
+                    <p><strong>جوليان روتر</strong> طور مفهوم <strong>موضع التحكم</strong> الذي يميز بين الأشخاص ذوي موضع التحكم الداخلي (يعتقدون أنهم يتحكمون في حياتهم) والخارجي (يعتقدون أن القوى الخارجية تتحكم).</p>
+                </div>
+                
+                <div class="key-points">
+                    <h3>عناصر التعلم الاجتماعي</h3>
+                    <ul>
+                        <li><strong>الكفاءة الذاتية:</strong> الثقة في القدرة على النجاح</li>
+                        <li><strong>موضع التحكم الداخلي:</strong> الاعتقاد بالسيطرة على النتائج</li>
+                        <li><strong>التوقع:</strong> توقع النتائج الإيجابية للسلوك</li>
+                        <li><strong>التعزيز:</strong> المكافآت والعقوبات التي تؤثر على السلوك</li>
+                        <li><strong>النمذجة:</strong> التعلم من ملاحظة الآخرين</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="applications">
+                <h3>كيف تبني شخصية قوية بناءً على التعلم الاجتماعي؟</h3>
+                <p>• احط نفسك بنماذج إيجابية ناجحة</p>
+                <p>• طور كفاءتك الذاتية من خلال النجاحات الصغيرة</p>
+                <p>• اعمل على تحويل موضع تحكمك إلى الداخلي</p>
+                <p>• تعلم من أخطائك وأخطاء الآخرين</p>
+            </div>
+        </div>
+
+        <!-- الصلابة النفسية -->
+        <div id="hardiness" class="theory-detail">
+            <div class="theory-header">
+                <i class="theory-icon fas fa-user-shield"></i>
+                <div>
+                    <h2 class="theory-title">نظرية الصلابة النفسية</h2>
+                    <div class="psychologist">سوزان كوباسا - سالفاتور مادي</div>
+                </div>
+            </div>
+            
+            <div class="theory-content">
+                <div class="theory-description">
+                    <p>تهتم نظرية الصلابة النفسية بفهم كيف يبقى بعض الناس أصحاء تحت الضغوط بينما يمرض آخرون. الصلابة النفسية هي سمة شخصية تعمل كموارد مقاومة للضغوط.</p>
+                    
+                    <p>تتكون الصلابة النفسية من ثلاثة مكونات مترابطة:</p>
+                    
+                    <p><strong>الالتزام (Commitment):</strong> الميل إلى الانخراط الكامل في الأنشطة الحياتية بدلاً من العزلة. الشخص الملتزم يجد معنى وقيمة في ما يفعله.</p>
+                    
+                    <p><strong>التحكم (Control):</strong> الاعتقاد بالقدرة على التأثير في الأحداث بدلاً من الشعور بالعجز. الشخص المتحكم يعتقد أنه يمكنه التأثير في نتائج حياته.</p>
+                    
+                    <p><strong>التحدي (Challenge):</strong> اعتبار التغير مصدراً للنمو بدلاً من التهديد. الشخص المتحدي ينظر إلى الصعوبات كفرص للتعلم والتطور.</p>
+                    
+                    <p>هذه المكونات الثلاثة تساعد في تحويل التقييم المعرفي للضغوط من تهديد إلى تحدٍ، مما يسهل التعامل معها.</p>
+                </div>
+                
+                <div class="key-points">
+                    <h3>خصائص الشخصية الصلبة</h3>
+                    <ul>
+                        <li>القدرة على تحمل الغموض وعدم اليقين</li>
+                        <li>المرونة في مواجهة التغيرات</li>
+                        <li>القدرة على إيجاد المعنى في الشدائد</li>
+                        <li>الميل إلى التحول الإيجابي بعد الصعوبات</li>
+                        <li>القدرة على الحفاظ على الصحة تحت الضغط</li>
+                        <li>الميل إلى التفاؤل الواقعي</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="applications">
+                <h3>كيف تطور الصلابة النفسية؟</h3>
+                <p>• ابحث عن المعنى والقيمة في أنشطتك اليومية</p>
+                <p>• طور إحساسك بالسيطرة من خلال اتخاذ القرارات</p>
+                <p>• انظر للتغيرات كفرص للنمو وليس تهديدات</p>
+                <p>• تدرب على حل المشكلات بشكل استباقي</p>
+                <p>• ابق منفتحاً على التجارب الجديدة</p>
+            </div>
+        </div>
+
+        <!-- التقييم المعرفي -->
+        <div id="cognitive" class="theory-detail">
+            <div class="theory-header">
+                <i class="theory-icon fas fa-cogs"></i>
+                <div>
+                    <h2 class="theory-title">نظرية التقييم المعرفي للضغوط</h2>
+                    <div class="psychologist">ريتشارد لازاروس - سوزان فولكمان</div>
+                </div>
+            </div>
+            
+            <div class="theory-content">
+                <div class="theory-description">
+                    <p>تركز نظرية التقييم المعرفي على كيفية تفسير الأفراد للمواقف الضاغطة وتقييمها، وكيف يؤثر هذا التقييم على استجاباتهم العاطفية والسلوكية.</p>
+                    
+                    <p>وفقاً للازاروس وفولكمان، يمر الفرد بمرحلتين من التقييم:</p>
+                    
+                    <p><strong>التقييم الأولي (Primary Appraisal):</strong> تقييم ما إذا كان الموقف يمثل تهديداً، تحدياً، أو ضرراً. هنا نسأل: "ما أهمية هذا الموقف لي؟"</p>
+                    
+                    <p><strong>التقييم الثانوي (Secondary Appraisal):</strong> تقييم الموارد والاستراتيجيات المتاحة للتعامل مع الموقف. هنا نسأل: "ما الذي يمكنني فعله حيال هذا الموقف؟"</p>
+                    
+                    <p>هناك أيضاً <strong>التقييم المستمر</strong> حيث يعيد الفرد تقييم الموقف والاستراتيجيات بناءً على التغيرات.</p>
+                    
+                    <p>الشخصية القوية تمتلك أنماط تقييم معرفي إيجابية، حيث تميل إلى رؤية المواقف الصعبة كتحديات قابلة للتعامل معها بدلاً من تهديدات ساحقة.</p>
+                </div>
+                
+                <div class="key-points">
+                    <h3>أنماط التقييم المعرفي</h3>
+                    <ul>
+                        <li><strong>التقييم كتحدٍ:</strong> رؤية الموقف كفرصة للنمو</li>
+                        <li><strong>التقييم كتهديد:</strong> رؤية الموقف كمصدر للضرر</li>
+                        <li><strong>تقييم الضرر/الخسارة:</strong> تقييم ما فقد بالفعل</li>
+                        <li><strong>تقييم الموارد:</strong> تقييم ما هو متاح للتعامل</li>
+                        <li><strong>تقييم الفعالية:</strong> تقييم قدرة الاستراتيجيات</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="applications">
+                <h3>كيف تطور أنماط التقييم المعرفي الإيجابية؟</h3>
+                <p>• تدرب على إعادة صياغة المواقف كتحديات</p>
+                <p>• طور وعيك بأنماط تفكيرك التلقائية</p>
+                <p>• تعلم تقنيات إعادة الهيكلة المعرفية</p>
+                <p>• ركز على الموارد المتاحة بدلاً
+                                            <p>• احتفظ بقائمة بمهاراتك ونجاحاتك السابقة</p>
+                        <p>• مارس التفكير الواقعي المتوازن</p>
+                    </div>
+                </div>
+
+                <!-- علم النفس الإيجابي -->
+                <div id="positive" class="theory-detail">
+                    <div class="theory-header">
+                        <i class="theory-icon fas fa-hands-helping"></i>
+                        <div>
+                            <h2 class="theory-title">علم النفس الإيجابي والشخصية</h2>
+                            <div class="psychologist">مارتن سليجمان - كريس بيترسون - ميهالي كسيزنتيميهالي</div>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-content">
+                        <div class="theory-description">
+                            <p>يركز علم النفس الإيجابي على دراسة نقاط القوة والفضائل التي تمكن الأفراد والمجتمعات من الازدهار. بدلاً من التركيز على الأمراض النفسية، يهتم هذا المجال بما يجعل الحياة تستحق العيش.</p>
+                            
+                            <p><strong>مارتن سليجمان</strong> طور نموذج <strong>السعادة الحقيقية</strong> الذي يتكون من ثلاثة أبعاد:</p>
+                            <ul>
+                                <li><strong>الحياة الممتعة:</strong> المشاعر الإيجابية والمتعة</li>
+                                <li><strong>الحياة المنشغلة:</strong> الانغماس في الأنشطة</li>
+                                <li><strong>الحياة ذات المعنى:</strong> الانتماء لشيء أكبر من الذات</li>
+                            </ul>
+                            
+                            <p>كما حدد <strong>كسيزنتيميهالي</strong> مفهوم <strong>التدفق</strong> - حالة من الانغماس الكامل في نشاط ما حيث يختفي الإحساس بالوقت والذات.</p>
+                            
+                            <p>حدد <strong>بيترسون وسليجمان</strong> 24 نقطة قوة شخصية تصنف تحت 6 فضائل عالمية: الحكمة، الشجاعة، الإنسانية، العدل، الاعتدال، والتعالي.</p>
+                        </div>
+                        
+                        <div class="key-points">
+                            <h3>الفضائل الست ونقاط القوة</h3>
+                            <ul>
+                                <li><strong>الحكمة:</strong> الإبداع، الفضول، الحكمة العملية</li>
+                                <li><strong>الشجاعة:</strong> الشجاعة، المثابرة، النزاهة</li>
+                                <li><strong>الإنسانية:</strong> الحب، اللطف، الذكاء الاجتماعي</li>
+                                <li><strong>العدل:</strong> العمل الجماعي، الإنصاف، القيادة</li>
+                                <li><strong>الاعتدال:</strong> التسامح، التواضع، الحذر</li>
+                                <li><strong>التعالي:</strong> الامتنان، الأمل، الروحانية</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="applications">
+                        <h3>كيف تبني شخصية قوية بناءً على علم النفس الإيجابي؟</h3>
+                        <p>• حدد نقاط قوتك واستخدمها بانتظام</p>
+                        <p>• ابحث عن أنشطة تضعك في حالة التدفق</p>
+                        <p>• طور عادة الامتنان اليومي</p>
+                        <p>• ابحث عن المعنى والهدف في حياتك</p>
+                        <p>• احتفل بالنجاحات الصغيرة والكبيرة</p>
+                    </div>
+                </div>
+
+                <div class="comparison-section">
+                    <h2 class="section-title">مقارنة بين النظريات</h2>
+                    <div class="comparison-grid">
+                        <div class="comparison-card">
+                            <h3 class="comparison-title">نظرية السمات</h3>
+                            <p><strong>التركيز:</strong> السمات الثابتة</p>
+                            <p><strong>القوة:</strong> التصنيف والقياس</p>
+                            <p><strong>الضعف:</strong> إهمال السياق</p>
+                        </div>
+                        <div class="comparison-card">
+                            <h3 class="comparison-title">التحليل النفسي</h3>
+                            <p><strong>التركيز:</strong> العمليات اللاواعية</p>
+                            <p><strong>القوة:</strong> العمق والتحليل</p>
+                            <p><strong>الضعف:</strong> صعوبة القياس العلمي</p>
+                        </div>
+                        <div class="comparison-card">
+                            <h3 class="comparison-title">التعلم الاجتماعي</h3>
+                            <p><strong>التركيز:</strong> التفاعل مع البيئة</p>
+                            <p><strong>القوة:</strong> إمكانية التطبيق العملي</p>
+                            <p><strong>الضعف:</strong> إهمال الجوانب البيولوجية</p>
+                        </div>
+                        <div class="comparison-card">
+                            <h3 class="comparison-title">علم النفس الإيجابي</h3>
+                            <p><strong>التركيز:</strong> نقاط القوة والازدهار</p>
+                            <p><strong>القوة:</strong> النظرة الإيجابية والتطبيق</p>
+                            <p><strong>الضعف:</strong> إهمال الجوانب السلبية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="applications" style="margin-top: 30px;">
+                    <h3>برنامج عملي لبناء شخصية قوية</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                        <div>
+                            <h4>الأسبوع 1-2: الوعي الذاتي</h4>
+                            <p>• حدد سماتك الشخصية الرئيسية</p>
+                            <p>• تعرف على نقاط قوتك وضعفك</p>
+                            <p>• ابدأ مفكرة للتفكير الذاتي</p>
+                        </div>
+                        <div>
+                            <h4>الأسبوع 3-4: تطوير المهارات</h4>
+                            <p>• تعلم مهارات التواصل الفعال</p>
+                            <p>• طور مهارات حل المشكلات</p>
+                            <p>• مارس إدارة المشاعر</p>
+                        </div>
+                        <div>
+                            <h4>الأسبوع 5-6: بناء المرونة</h4>
+                            <p>• تعرض لتحديات صغيرة</p>
+                            <p>• تدرب على إعادة التقييم المعرفي</p>
+                            <p>• طور عادات الصلابة النفسية</p>
+                        </div>
+                        <div>
+                            <h4>الأسبوع 7-8: التكامل والتطبيق</h4>
+                            <p>• طبق ما تعلمته في الحياة اليومية</p>
+                            <p>• احتفل بتقدمك</p>
+                            <p>• ضع أهدافاً للمستقبل</p>
+                        </div>
+                    </div>
+                </div>
+
+                <footer>
+                    <p>تم إعداد هذا المحتوى بناءً على أحدث الأبحاث في علم النفس الشخصية والتنمية البشرية</p>
+                    <p>© 2024 - مركز المعرفة النفسية - جميع الحقوق محفوظة</p>
+                    <button class="back-btn" onclick="scrollToTop()">العودة إلى الأعلى</button>
+                </footer>
+            </div>
+
+            <script>
+                function showTheory(theoryId) {
+                    // إخفاء كل النظريات
+                    const theories = document.querySelectorAll('.theory-detail');
+                    theories.forEach(theory => {
+                        theory.classList.remove('active');
+                    });
+                    
+                    // إزالة النشاط من كل الأزرار
+                    const buttons = document.querySelectorAll('.theory-btn');
+                    buttons.forEach(button => {
+                        button.classList.remove('active');
+                    });
+                    
+                    // إظهار النظرية المحددة
+                    document.getElementById(theoryId).classList.add('active');
+                    
+                    // تفعيل الزر المحدد
+                    event.currentTarget.classList.add('active');
+                }
+                
+                function scrollToTop() {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                }
+                
+                // إضافة تأثيرات تفاعلية
+                document.addEventListener('DOMContentLoaded', function() {
+                    const cards = document.querySelectorAll('.comparison-card, .theory-btn');
+                    
+                    cards.forEach(card => {
+                        card.addEventListener('mouseenter', function() {
+                            this.style.transform = 'translateY(-5px)';
+                            this.style.transition = 'transform 0.3s ease';
+                        });
+                        
+                        card.addEventListener('mouseleave', function() {
+                            this.style.transform = 'translateY(0)';
+                        });
+                    });
+                    
+                    // إضافة تأثير كتابة للنصوص الرئيسية
+                    const headings = document.querySelectorAll('.theory-title');
+                    headings.forEach(heading => {
+                        heading.style.animation = 'fadeIn 1s ease-in';
+                    });
+                });
+            </script>
+        </body>
+        </html>
